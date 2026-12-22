@@ -1,0 +1,9 @@
+.section__aside {
+  padding-top: 15px;
+}
+
+@media (max-width:680px) {
+  .section__aside {
+    padding: 0;
+  }
+}

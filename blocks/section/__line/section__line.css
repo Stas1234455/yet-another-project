@@ -1,0 +1,12 @@
+.section__line {
+  height: 2px;
+  background: var(--blue);
+  width: 65px;
+  margin-top: 24px;
+}
+
+@media (max-width:680px) {
+  .section__line {
+    display: none;
+  }
+}

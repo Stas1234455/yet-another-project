@@ -1,0 +1,10 @@
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.eyebrow {
+  color: var(--blue);
+  margin: 0 0 24px;
+}

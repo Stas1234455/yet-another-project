@@ -1,0 +1,11 @@
+.section__intro_theme_light .section__title {
+  color: #fff;
+}
+
+.section__intro_theme_light .section__description {
+  color: #b7b7c4;
+}
+
+.section__intro_theme_light .section__number {
+  color: var(--mint);
+}

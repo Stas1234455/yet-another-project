@@ -1,0 +1,17 @@
+.section__title {
+  font-size: clamp(38px,5vw,70px);
+  line-height: 1.09;
+  letter-spacing: -2.6px;
+  margin: 16px 0 27px;
+  font-weight: 850;
+}
+
+.section__title span {
+  color: var(--blue);
+}
+
+@media (max-width:680px) {
+  .section__title {
+    letter-spacing: -1.5px;
+  }
+}

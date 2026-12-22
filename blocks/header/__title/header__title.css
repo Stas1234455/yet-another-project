@@ -1,0 +1,38 @@
+.header__title {
+  font-size: clamp(64px,8.7vw,126px);
+  line-height: .92;
+  letter-spacing: -7px;
+  margin: 0 0 34px;
+  font-weight: 900;
+}
+
+.header__title em {
+  font-weight: 400;
+  font-family: Georgia,serif;
+  letter-spacing: -6px;
+}
+
+@media (max-width:1000px) {
+  .header__title {
+    font-size: 80px;
+    letter-spacing: -5px;
+  }
+}
+
+@media (max-width:680px) {
+  .header__title {
+    font-size: clamp(56px,12.5vw,80px);
+    letter-spacing: -4px;
+    margin: 0 0 24px;
+  }
+}
+
+.header__title em {
+  font-family: "Palatino Linotype",Georgia,serif;
+}
+
+@media (max-width:680px) {
+  .header__title em {
+    letter-spacing: -3px;
+  }
+}

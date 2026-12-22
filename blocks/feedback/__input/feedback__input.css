@@ -1,0 +1,13 @@
+.feedback__input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbb;
+  font: inherit;
+  background: white;
+  color: var(--ink);
+}
+
+.feedback__input:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}

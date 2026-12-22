@@ -1,0 +1,10 @@
+.section {
+  padding: 120px 0;
+  scroll-margin-top: 20px;
+}
+
+@media (max-width:680px) {
+  .section {
+    padding: 70px 0;
+  }
+}

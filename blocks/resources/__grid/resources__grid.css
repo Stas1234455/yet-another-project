@@ -1,0 +1,17 @@
+.resources__grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 32px;
+  align-items: start;
+}
+
+.resources__grid {
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 18px;
+}
+
+@media (max-width:680px) {
+  .resources__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

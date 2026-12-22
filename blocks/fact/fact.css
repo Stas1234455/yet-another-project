@@ -1,0 +1,13 @@
+.fact {
+  padding: 36px 27px;
+  min-height: 250px;
+  border-right: 1px solid #dad7cf;
+  border-bottom: 1px solid #dad7cf;
+}
+
+@media (max-width:680px) {
+  .fact {
+    padding: 24px 17px;
+    min-height: 220px;
+  }
+}

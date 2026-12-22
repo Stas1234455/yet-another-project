@@ -1,0 +1,15 @@
+.header__content {
+  display: flex;
+  min-height: 570px;
+  align-items: center;
+  position: relative;
+}
+
+@media (max-width:680px) {
+  .header__content {
+    display: block;
+    min-height: 0;
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+}

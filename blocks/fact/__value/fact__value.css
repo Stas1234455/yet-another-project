@@ -1,0 +1,26 @@
+.fact__value {
+  font-size: 72px;
+  letter-spacing: -5px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.fact__value span {
+  font-size: 20px;
+  letter-spacing: -1px;
+  margin-left: 7px;
+  color: var(--blue);
+}
+
+@media (max-width:680px) {
+  .fact__value {
+    font-size: 48px;
+    letter-spacing: -3px;
+  }
+}
+
+@media (max-width:680px) {
+  .fact__value span {
+    font-size: 14px;
+  }
+}

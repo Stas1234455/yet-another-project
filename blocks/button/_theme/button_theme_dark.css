@@ -1,0 +1,8 @@
+.button_theme_dark {
+  background: var(--ink);
+  color: #fff;
+}
+
+.button_theme_dark:hover {
+  background: var(--blue);
+}

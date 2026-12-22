@@ -1,0 +1,10 @@
+.technique-card__symbol {
+  width: 58px;
+  height: 58px;
+  background: #eff2ff;
+  color: var(--blue);
+  font-size: 35px;
+  display: grid;
+  place-items: center;
+  margin: 26px 0 20px;
+}

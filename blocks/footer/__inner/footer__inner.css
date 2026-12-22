@@ -1,0 +1,30 @@
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer__inner p {
+  font-size: 14px;
+  color: #afb0bc;
+  margin: 0;
+}
+
+.footer__inner nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.footer__inner nav a:hover {
+  color: var(--mint);
+}
+
+@media (max-width:680px) {
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: 27px;
+  }
+}

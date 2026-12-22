@@ -1,0 +1,13 @@
+.logo {
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: -1.8px;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+@media (max-width:680px) {
+  .logo {
+    font-size: 25px;
+  }
+}

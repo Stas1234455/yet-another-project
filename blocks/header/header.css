@@ -1,0 +1,12 @@
+.header {
+  background: var(--cream);
+  min-height: 720px;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width:680px) {
+  .header {
+    min-height: auto;
+  }
+}

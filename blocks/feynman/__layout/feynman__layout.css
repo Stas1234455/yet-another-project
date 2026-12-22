@@ -1,0 +1,19 @@
+.feynman__layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 95px;
+  align-items: center;
+}
+
+@media (max-width:1000px) {
+  .feynman__layout {
+    gap: 40px;
+  }
+}
+
+@media (max-width:680px) {
+  .feynman__layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}

@@ -1,0 +1,14 @@
+.resources__link {
+  display: block;
+  padding: 25px 16px;
+  text-align: center;
+  font-weight: 800;
+  border: 1px solid var(--line);
+  -webkit-transition: background .2s,color .2s;
+  transition: background .2s,color .2s;
+}
+
+.resources__link:hover {
+  background: var(--blue);
+  color: #fff;
+}

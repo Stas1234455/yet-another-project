@@ -1,0 +1,24 @@
+.technique-card {
+  background: white;
+  border: 1px solid #e9e9ee;
+  flex: 1 1 290px;
+  max-width: 375px;
+  padding: 30px;
+  min-height: 285px;
+  -webkit-transition: transform .2s,box-shadow .2s;
+  transition: transform .2s,box-shadow .2s;
+}
+
+.technique-card:hover {
+  -webkit-transform: translateY(-5px);
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px #14192911;
+}
+
+@media (max-width:680px) {
+  .technique-card {
+    flex-basis: 100%;
+    max-width: none;
+    min-height: 0;
+  }
+}

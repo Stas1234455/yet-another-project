@@ -1,0 +1,18 @@
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  border-top: 1px solid #dad7cf;
+  border-left: 1px solid #dad7cf;
+}
+
+@media (max-width:1000px) {
+  .facts-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media (max-width:680px) {
+  .facts-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

@@ -1,0 +1,11 @@
+.fact__text {
+  font-size: 14px;
+  color: #66665e;
+  margin: 0;
+}
+
+@media (max-width:680px) {
+  .fact__text {
+    font-size: 13px;
+  }
+}

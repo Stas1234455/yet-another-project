@@ -1,0 +1,17 @@
+.footer__bottom {
+  border-top: 1px solid #393b44;
+  margin-top: 80px;
+  padding-top: 23px;
+  color: #9597a2;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width:680px) {
+  .footer__bottom {
+    margin-top: 45px;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}
