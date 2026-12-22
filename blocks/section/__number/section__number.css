@@ -1,0 +1,10 @@
+.section__number {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.section__number {
+  color: var(--blue);
+  display: block;
+}

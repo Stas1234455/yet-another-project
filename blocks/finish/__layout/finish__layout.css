@@ -1,0 +1,57 @@
+.finish__layout em {
+  font-weight: 400;
+  font-family: Georgia,serif;
+  letter-spacing: -6px;
+}
+
+.finish__layout {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.finish__layout .section__number {
+  color: #25360b;
+}
+
+.finish__layout .section__title {
+  font-size: clamp(58px,8vw,108px);
+}
+
+.finish__layout p {
+  font-size: 19px;
+  max-width: 520px;
+}
+
+.finish__layout .button {
+  margin-bottom: 20px;
+}
+
+@media (max-width:680px) {
+  .finish__layout {
+    display: block;
+  }
+}
+
+@media (max-width:680px) {
+  .finish__layout .section__title {
+    font-size: 65px;
+  }
+}
+
+@media (max-width:680px) {
+  .finish__layout .button {
+    margin-top: 20px;
+  }
+}
+
+.finish__layout em {
+  font-family: "Palatino Linotype",Georgia,serif;
+}
+
+@media (max-width:680px) {
+  .finish__layout em {
+    letter-spacing: -3px;
+  }
+}

@@ -1,0 +1,11 @@
+.principle {
+  background: #222532;
+  padding: 36px;
+  min-height: 235px;
+}
+
+@media (max-width:680px) {
+  .principle {
+    min-height: 0;
+  }
+}

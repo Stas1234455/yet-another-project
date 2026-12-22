@@ -1,0 +1,21 @@
+.button {
+  display: inline-flex;
+  gap: 30px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  font-size: 14px;
+  font-weight: 700;
+  -webkit-transition: transform .2s,background .2s;
+  transition: transform .2s,background .2s;
+}
+
+.button:hover {
+  -webkit-transform: translateY(-3px);
+  transform: translateY(-3px);
+}
+
+.button span {
+  font-size: 22px;
+  line-height: 1;
+}

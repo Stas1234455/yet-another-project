@@ -1,0 +1,10 @@
+.fact__title {
+  font-size: 18px;
+  margin: 16px 0 10px;
+}
+
+@media (max-width:680px) {
+  .fact__title {
+    font-size: 16px;
+  }
+}

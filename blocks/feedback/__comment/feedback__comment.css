@@ -1,0 +1,6 @@
+.feedback__comment {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin: 12px 0;
+  white-space: pre-wrap;
+}

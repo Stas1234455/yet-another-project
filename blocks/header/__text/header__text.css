@@ -1,0 +1,12 @@
+.header__text {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 53%;
+  padding-block: 55px;
+}
+
+@media (max-width:680px) {
+  .header__text {
+    padding: 0;
+  }
+}

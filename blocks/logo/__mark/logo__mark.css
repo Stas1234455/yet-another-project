@@ -1,0 +1,12 @@
+.logo__mark {
+  color: var(--blue);
+  font-size: 36px;
+  vertical-align: -2px;
+  margin-right: 7px;
+}
+
+@media (max-width:680px) {
+  .logo__mark {
+    font-size: 30px;
+  }
+}

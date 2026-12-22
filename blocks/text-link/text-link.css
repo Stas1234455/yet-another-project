@@ -1,0 +1,10 @@
+.text-link {
+  font-weight: 800;
+  color: var(--blue);
+  border-bottom: 2px solid var(--blue);
+  padding-bottom: 5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 17px;
+}

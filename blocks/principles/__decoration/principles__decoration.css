@@ -1,0 +1,21 @@
+.principles__decoration {
+  position: absolute;
+  color: #ffffff06;
+  font-size: 720px;
+  right: -160px;
+  bottom: -440px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.principles__decoration {
+  -webkit-animation: spin 50s linear infinite;
+  animation: spin 50s linear infinite;
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .principles__decoration {
+    -webkit-animation: none;
+    animation: none;
+  }
+}

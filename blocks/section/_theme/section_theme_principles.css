@@ -1,0 +1,11 @@
+.section_theme_principles {
+  background: #161823;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.section_theme_principles .container {
+  position: relative;
+  z-index: 1;
+}

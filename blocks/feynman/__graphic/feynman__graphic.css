@@ -1,0 +1,18 @@
+.feynman__graphic {
+  background: #e6edff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 445px;
+  overflow: hidden;
+}
+
+.feynman__graphic img {
+  width: 94%;
+}
+
+@media (max-width:680px) {
+  .feynman__graphic {
+    min-height: 280px;
+  }
+}

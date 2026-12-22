@@ -1,0 +1,14 @@
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 31px;
+  border-bottom: 1px solid #dddacf;
+}
+
+@media (max-width:680px) {
+  .header__inner {
+    padding-block: 20px;
+    display: block;
+  }
+}

@@ -1,0 +1,38 @@
+.header__sticker {
+  position: absolute;
+  z-index: 2;
+  bottom: 40px;
+  right: 30px;
+  background: #fff;
+  padding: 18px 22px;
+  -webkit-transform: rotate(8deg);
+  transform: rotate(8deg);
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.2;
+  box-shadow: 0 12px 32px #00000018;
+}
+
+.header__sticker span {
+  color: var(--blue);
+}
+
+@media (max-width:680px) {
+  .header__sticker {
+    font-size: 13px;
+    right: 6px;
+    bottom: 0;
+  }
+}
+
+.header__sticker {
+  -webkit-animation: float-sticker 4s ease-in-out infinite;
+  animation: float-sticker 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .header__sticker {
+    -webkit-animation: none;
+    animation: none;
+  }
+}

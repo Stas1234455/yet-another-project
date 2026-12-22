@@ -1,0 +1,7 @@
+@-webkit-keyframes float-sticker {0%,100%{-webkit-transform:rotate(8deg) translateY(0);transform:rotate(8deg) translateY(0)}50%{-webkit-transform:rotate(4deg) translateY(-12px);transform:rotate(4deg) translateY(-12px)}}
+
+@keyframes float-sticker {0%,100%{transform:rotate(8deg) translateY(0)}50%{transform:rotate(4deg) translateY(-12px)}}
+
+@-webkit-keyframes spin {to{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}
+
+@keyframes spin {to{transform:rotate(360deg)}}

@@ -1,0 +1,15 @@
+.navigation__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 32px;
+}
+
+@media (max-width:680px) {
+  .navigation__list {
+    gap: 17px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+}
